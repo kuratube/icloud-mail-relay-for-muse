@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+# Never commit a filled-in copy with your password/token.
+*-local.py
+.env
