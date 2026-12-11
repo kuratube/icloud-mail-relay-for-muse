@@ -4,7 +4,7 @@ iCloudメール（@icloud.com）を、AIアシスタント「Muse」から読め
 
 ポイントは、**App用パスワードをAI側に渡さないこと**。自分のPCで小さな中継プログラムを動かし、パスワードはPCの中だけに置きます。PCとMuseはTailscale経由でつながるので、外のネットワークからは届きません。
 
-解説動画: （公開後にURLをここへ）
+解説動画: https://youtu.be/U-LBCh5rRdM
 
 ## 仕組み
 
